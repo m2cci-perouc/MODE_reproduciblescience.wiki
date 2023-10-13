@@ -26,24 +26,19 @@ Why worrying about it?
 
 **Part II : Spatial series**
 
-1) Connection among neighbors
+1) Connection among neighbors // 1- Explore connections among points (i.e. the lag in space) 2- Give a weight to each pair of connected points
 
-**Steps:**
-1- Explore connections among points (i.e. the lag in space)
-2- Give a weight to each pair of connected points
-3- Calculate and test the autocorrelation index
+
+
+
+2) Detecting spatial autocorrelation at global and local scales // 3- Calculate and test the autocorrelation index
+
 - Global index: one value for all data, ok for stationary process
 - Local index: one value per point, when non stationarity
-4- Accounting for spatial autocorrelation in the analyses : autoregressive
-models and geographically weighted regression
 
 
 
-2) Detecting spatial autocorrelation at global and local scales
-
-
-
-**3) Spatial modelling (Taking into account in the analysis: autoregressive models and geographically weighted regression)**
+**3) Spatial modelling (4- Taking into account in the analysis: autoregressive models and geographically weighted regression)**
 
 <img width="569" alt="image" src="https://github.com/cPerou/MODE_reproduciblescience/assets/145619465/c617a449-e354-4016-a2bc-3d84e574466d">
 
