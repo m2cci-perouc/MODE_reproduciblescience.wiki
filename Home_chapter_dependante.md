@@ -43,5 +43,7 @@ models and geographically weighted regression
 
 <img width="569" alt="image" src="https://github.com/cPerou/MODE_reproduciblescience/assets/145619465/c617a449-e354-4016-a2bc-3d84e574466d">
 
+--Lagrange Multiplier diagnostics (for spatial dependence in linear models)
+
 
 
