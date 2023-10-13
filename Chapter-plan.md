@@ -1,5 +1,3 @@
-## Organization of our objectives
-
 **Title : Manipulating dependent data (space and time)**
 
 Plan : 
