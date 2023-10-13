@@ -18,6 +18,8 @@ Why worrying about it?
 
 **Part I : Time series**
 
+Time series : linear, in order
+
 **1) Stationary and non-stationary process**
 
 **2) Detecting temporal autocorrelation**
@@ -30,15 +32,24 @@ Why worrying about it?
 
 **Part II : Spatial series**
 
+Spatial series : 2 dimensions, no order 
+
 **1) Connection among neighbors // 1- Explore connections among points (i.e. the lag in space) 2- Give a weight to each pair of connected points**
+
+* Neighborhood criterion
+
+
+
+* Neighborhood weights
 
 
 
 
 **2) Detecting spatial autocorrelation at global and local scales // 3- Calculate and test the autocorrelation index**
 
-- Global index: one value for all data, ok for stationary process
-- Local index: one value per point, when non stationarity
+a) Global index: one value for all data, ok for stationary process
+
+b) Local index: one value per point, when non stationarity
 
 
 
