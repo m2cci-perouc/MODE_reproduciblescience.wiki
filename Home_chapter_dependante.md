@@ -39,4 +39,9 @@ models and geographically weighted regression
 
 2) Detecting spatial autocorrelation at global and local scales
 
-3) Taking into account in the analysis: autoregressive models and geographically weighted regression
+3) Spatial modelling (Taking into account in the analysis: autoregressive models and geographically weighted regression)
+
+<img width="569" alt="image" src="https://github.com/cPerou/MODE_reproduciblescience/assets/145619465/c617a449-e354-4016-a2bc-3d84e574466d">
+
+
+
