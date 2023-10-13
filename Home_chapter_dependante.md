@@ -6,6 +6,8 @@ Plan :
 
 **Introduction**
 
+What happens when data are not independant ? --> Example
+
 What is time and spatial series ? Autocorrelation ?
 
 Why worrying about it?
@@ -39,11 +41,21 @@ models and geographically weighted regression
 
 2) Detecting spatial autocorrelation at global and local scales
 
-3) Spatial modelling (Taking into account in the analysis: autoregressive models and geographically weighted regression)
+
+
+**3) Spatial modelling (Taking into account in the analysis: autoregressive models and geographically weighted regression)**
 
 <img width="569" alt="image" src="https://github.com/cPerou/MODE_reproduciblescience/assets/145619465/c617a449-e354-4016-a2bc-3d84e574466d">
 
--> Lagrange Multiplier diagnostics (for spatial dependence in linear models)
+3.1) Lagrange Multiplier diagnostics (for spatial dependence in linear models)
 
+Five statistics to detect spatial dependency in linear models
+* Testing for spatial dependency in residuals (LMerr)
+* Testing for spatial autocorrelation in response variable (LMlag)
+* Robusts tests (RLMerr, RLMlag)
 
+* Error lag model
+* Spatial lag model
+
+3.2) Geographically Weighted Regression (GWR)
 
