@@ -16,7 +16,7 @@ Why worrying about it?
 
 **Part I : Time series**
 
-Time series : linear, in order
+Time series : linear, 1 dimension, in order
 
 **1) Stationary and non-stationary process**
 
@@ -36,6 +36,12 @@ Spatial series : 2 dimensions, no order
 
 * Neighborhood criterion
 
+In order to determine which points are close to each other, it's essential to establish specific criteria rather than just distance on the x-axis. This approach will enable us to clearly define the parameters that determine proximity between points in our analysis.
+
+1) We define connection criteria: this point A is connected to point B, which will be connected to point C, and so on. It has to be translated into a numerical value.
+2) We will transform this information into a numerical value
+3) We will be able to calculate an autocorrelation coefficient
+4) If we've detected spatial autocorrelation, how do we integrate it into our analyses? --> we'll see how
 
 
 * Neighborhood weights
