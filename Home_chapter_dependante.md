@@ -26,6 +26,15 @@ Why worrying about it?
 
 1) Connection among neighbors
 
+Steps:
+1. Explore connections among points (i.e. the lag in space)
+2. Give a weight to each pair of connected points
+3. Calculate and test the autocorrelation index
+- Global index: one value for all data, ok for stationary process
+- Local index: one value per point, when non stationarity
+4. Accounting for spatial autocorrelation in the analyses : autoregressive
+models and geographically weighted regression
+
 
 2) Detecting spatial autocorrelation at global and local scales
 
