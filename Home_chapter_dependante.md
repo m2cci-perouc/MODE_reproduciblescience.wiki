@@ -18,11 +18,11 @@ Why worrying about it?
 
 **Part I : Time series**
 
-1) Stationary and non-stationary process
+**1) Stationary and non-stationary process**
 
-2) Detecting temporal autocorrelation
+**2) Detecting temporal autocorrelation**
 
-3) Taking into account in the analysis: autoregressive models and ARIMA
+**3) Taking into account in the analysis: autoregressive models and ARIMA**
 
 
 
@@ -30,26 +30,26 @@ Why worrying about it?
 
 **Part II : Spatial series**
 
-_1) Connection among neighbors // 1- Explore connections among points (i.e. the lag in space) 2- Give a weight to each pair of connected points_
+**1) Connection among neighbors // 1- Explore connections among points (i.e. the lag in space) 2- Give a weight to each pair of connected points**
 
 
 
 
-_2) Detecting spatial autocorrelation at global and local scales // 3- Calculate and test the autocorrelation index_
+**2) Detecting spatial autocorrelation at global and local scales // 3- Calculate and test the autocorrelation index**
 
 - Global index: one value for all data, ok for stationary process
 - Local index: one value per point, when non stationarity
 
 
 
-_3) Spatial modelling (4- Taking into account in the analysis: autoregressive models and geographically weighted regression)_
+**3) Spatial modelling (4- Taking into account in the analysis: autoregressive models and geographically weighted regression)**
 
 <img width="569" alt="image" src="https://github.com/cPerou/MODE_reproduciblescience/assets/145619465/c617a449-e354-4016-a2bc-3d84e574466d">
 
 
 
 
-3.1) Lagrange Multiplier diagnostics (for spatial dependence in linear models)
+_3.1) Lagrange Multiplier diagnostics (for spatial dependence in linear models)_
 
 Five statistics to detect spatial dependency in linear models
 * Testing for spatial dependency in residuals (LMerr)
@@ -61,5 +61,5 @@ _
 
 
 
-3.2) Geographically Weighted Regression (GWR)
+_3.2) Geographically Weighted Regression (GWR)_
 
