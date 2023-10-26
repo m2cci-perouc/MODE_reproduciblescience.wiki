@@ -51,9 +51,24 @@ In order to determine which points are close to each other, it's essential to es
 
 **2) Detecting spatial autocorrelation at global and local scales // 3- Calculate and test the autocorrelation index**
 
+Spatial autocorrelation indices measure the spatial dependence between values of the same variable
+in different places in space. The more the observation values are influenced by observation values
+that are geographically close to them, the greater the spatial correlation.
+
 a) Global index: one value for all data, ok for stationary process
+In order to detect spatial autocorrelation at a global scale,
+Given a set of features and an associated attribute, it evaluates whether the pattern expressed is clustered, dispersed, or random. 
+
+Moran Index I : formula
+When I=0, no autocorrelation
+- When I>0, positive autocorrelation, the Zi close in space are similar
+- When I<0, negative autocorrelation, the Zi close in space are dissimilar
+
+
 
 b) Local index: one value per point, when non stationarity
+
+Local Moran Index
 
 
 
