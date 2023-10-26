@@ -59,6 +59,8 @@ a) Global index: one value for all data, ok for stationary process
 In order to detect spatial autocorrelation at a global scale,
 Given a set of features and an associated attribute, it evaluates whether the pattern expressed is clustered, dispersed, or random. 
 
+*Quand tu parleras de l'autocorrélogramme, si tu peux mettre des exemples pour différencier les processus stationnaires des non stationnaires*
+
 Moran Index I : formula
 When I=0, no autocorrelation
 - When I>0, positive autocorrelation, the Zi close in space are similar
