@@ -5,14 +5,14 @@ Plan :
 
 **Introduction**
 
-What happens when data are not independant ? --> Example
+* What happens when data are not independant ? --> Example
 
 Some properties of spatial data contradict the assumptions necessary to the use of standard statistical
 methods. For instance, the hypothesis that observations are independent, a requirement in most models, is not verified when spatial dependence exists – when the value of observation i influences the value of the neighbouring j observation.
 
-What is time and spatial series ? Autocorrelation ?
+* What is time and spatial series ? Autocorrelation ?
 
-Why worrying about it?
+* Why worrying about it?
 
 
 
